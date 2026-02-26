@@ -2,62 +2,60 @@
 
 Developed during my internship at People Media Factory (MediaTech Company).
 
-This is a full-stack Generative AI application integrating pretrained audio models with a custom-built web interface and GPU acceleration.
+This is a full-stack AI-based Audio Processing platform integrating generative sound models, music analysis, and backend APIs.
 
 ---
 
 ## 🚀 Features
 
-### 🎼 Text-to-Music
-Generate instrumental music from text prompts using MusicGen and PyTorch.
+### 🔊 Text-to-SFX (AudioLDM)
+- Generate sound effects from natural language prompts
+- Implemented using pretrained AudioLDM model
+- FastAPI backend integration
 
-### 🔊 Text-to-SFX
-Generate cinematic sound effects from text descriptions.
+### 🎹 Key Analyzer
+- Detect musical key from uploaded audio (WAV/MP3)
+- Chromagram-based analysis using Librosa
+- Scale detection (Major / Minor)
 
-### 🎹 Key Detection
-Detect musical key of uploaded songs using Librosa.
+### 🎼 Key Converter
+- Convert audio into selected root + scale
+- Pitch shifting and audio merge logic
+- WAV and MP3 output support
 
-### ✍️ Lyrics Generator
-Generate themed lyrics using transformer-based LLMs.
-
----
-
-## 🏗️ Architecture
-
-Frontend (HTML/CSS/JavaScript)
-        ↓
-Node.js API Layer
-        ↓
-Python Backend (PyTorch Inference)
-        ↓
-Pretrained Models (MusicGen / LLM)
-        ↓
-CUDA GPU
+### 🎤 AI Lyrics Generator
+- Prompt-based lyric generation
+- MusicGen integration
+- Text-to-Speech pipeline
+- Voice cloning modules
+- Audio mixing utilities
 
 ---
 
-## ⚙️ Tech Stack
+## 🛠 Tech Stack
 
 - Python
 - PyTorch
-- HuggingFace Transformers
-- MusicGen / AudioCraft
+- FastAPI
 - Librosa
-- HTML
-- CSS
-- JavaScript
-- Node.js
-- CUDA (GPU)
-- PyInstaller (.exe packaging)
+- NumPy
+- Pydub
+- HuggingFace Transformers
+- AudioLDM
+- MusicGen
+- HTML / CSS / JavaScript
 
 ---
 
-## 🚀 Deployment
+## 🏗 Architecture
 
-Packaged as a Windows executable for easy usage without Python installation.
-
----
-
+Frontend (UI)
+      ↓
+FastAPI Backend
+      ↓
+AI Models (AudioLDM / MusicGen)
+      ↓
+Audio Processing & Conversion
 ## 👨‍💻 Author
 
 Aravind Naidu Yalla  
